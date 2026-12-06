@@ -1,0 +1,6 @@
+[project]
+name = "fairband"
+version = "1.0.0"
+description = "Illiquid bond valuation with calibrated uncertainty"
+requires-python = ">=3.10"
+dependencies = []

@@ -1,0 +1,9 @@
+name: ci
+on: [push]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t fairband .
+      - run: docker run --rm fairband
